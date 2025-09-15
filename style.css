@@ -1,0 +1,298 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  overflow-x: hidden;
+}
+
+.hero {
+      width: 100%;
+      padding: 20px;
+      background-color: #a445b2;
+      padding: 40px 20px;
+     background-size: cover;
+    }
+
+    /* Big top-center image */
+    .hero-top-image {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .hero-top-image img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    /* Flex area for form + left image */
+    .hero-content {
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    /* Small left image */
+    .hero-left {
+      flex: 1;
+      min-width: 250px;
+      max-width: 350px;
+    }
+
+    .hero-left img {
+      width:200%;
+      margin-left:-100%;
+      height: auto;
+      border-radius: 8px;
+      display: block;
+    }
+
+    /* Form */
+    .form-container {
+      flex: 2;
+      min-width: 320px;
+      max-width: 500px;
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .form-container h2 {
+      color: #333;
+      margin-bottom: 8px;
+      text-align: center;
+    }
+
+    .form-container h5 {
+      color: #777;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .form-container label {
+      display: block;
+      font-size: 14px;
+      margin-bottom: 5px;
+      color: #333;
+    }
+
+    .radio-group {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 15px;
+    }
+
+    .form-container input,
+    .form-container select,
+    .form-container button {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .form-container button {
+      background: #6a65c9;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+      transition: 0.3s;
+    }
+
+    .form-container button:hover {
+      background: #5752a3;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-content {
+        flex-direction: column;
+        align-items: center;
+      }
+      .hero-left,
+      .form-container {
+        max-width: 100%;
+      }
+    }
+/* Courses Section */
+
+ .theam {
+  margin: 2rem 0;
+  text-align: center;
+}
+
+.row2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.column2 {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  flex: 1 1 calc(33.33% - 2rem); /* exactly 3 in a row */
+  max-width: 350px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.column2 img {
+  max-width: 100px;
+  margin: 1rem auto;
+  display: block;
+}
+
+.column2 h2 {
+  font-size: 1.1rem;
+  color: #333;
+  margin-top: 1rem;
+}
+
+/* Number badge */
+.num {
+  position: absolute;
+  top: -15px;
+  left: -15px;
+  background: #6a65c9;
+  color: #fff;
+  font-weight: bold;
+  padding: 8px 14px;
+  border-radius: 50%;
+  font-size: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .column2 {
+    flex: 1 1 calc(50% - 2rem); /* 2 in a row on tablets */
+  }
+}
+
+@media (max-width: 600px) {
+  .column2 {
+    flex: 1 1 100%; /* 1 in a row on phones */
+  }
+}
+.row3 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.column3 {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  flex: 1 1 calc(25% - 1.5rem); /* 4 in one row */
+  max-width: 250px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.column3:hover {
+  transform: translateY(-5px);
+}
+
+.column3 h1 {
+  font-size: 1.8rem;
+  color: #6a65c9;
+  margin-bottom: 0.5rem;
+}
+
+.column3 h3 {
+  font-size: 1rem;
+  color: #444;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .column2 {
+    flex: 1 1 calc(50% - 1.5rem); /* 2 per row */
+  }
+  .column3 {
+    flex: 1 1 calc(50% - 1.5rem); /* 2 per row */
+  }
+}
+
+@media (max-width: 600px) {
+  .column2, .column3 {
+    flex: 1 1 100%; /* full width */
+  }
+}
+/* About Section */
+.about {
+  padding: 4rem 2rem;
+  background-color:#78309c;
+  color:#fff;
+  text-align: center;
+}
+.about .text-content {
+  max-width: 900px;
+  margin: auto;
+}
+.about h2, .about h3 {
+  margin-bottom: 1rem;
+  color:#ffe08a;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #333;
+  color: white;
+}
+
+/* ---------------- Responsive ---------------- */
+@media (max-width: 992px) {
+  .hero {
+    flex-direction: column;
+    padding: 60px 20px;
+    text-align: center;
+  }
+  .form-container {
+    margin-left: 0;
+    margin-top: 30px;
+    width: 90%;
+  }
+}
+
+@media (max-width: 768px) {
+  .row, .row2, .row3 {
+    flex-direction: column;
+    align-items: center;
+  }
+  .column, .column2, .column3 {
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  .courses h1 {
+    font-size: 24px;
+  }
+  .form-container {
+    padding: 15px;
+  }
+  input, select, button {
+    font-size: 12px;
+  }
+}

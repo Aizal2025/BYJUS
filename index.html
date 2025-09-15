@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BYJU'S Clone</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" type="text/css" href="script.js">
+</head>
+<!-- Firebase SDK -->
+<script src="https://www.gstatic.com/firebasejs/10.4.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.4.0/firebase-auth.js"></script>
+<script src="firebase-config.js"></script>
+<style type="text/css">
+  .hero {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 40px 20px;
+    gap: 30px;
+    flex-wrap: wrap;
+
+    
+</style>
+
+<body>
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+<!-- Big image top center -->
+  <div class="hero-top-image">
+    <img src="home-page-desktop-video-banner-july01.webp" alt="Main Top Image">
+  </div>
+
+  <!-- Small image left + form right -->
+  <div class="hero-content">
+    <div class="hero-left">
+      <img src="1721643915506.jpeg" alt="Small Left Image">
+    </div>
+
+    <div class="form-container">
+      <h2>Book Your Free Session</h2>
+      <h5>Learn from India's best teachers</h5>
+      
+      <form id="contact-form">
+  <label>Select the Session Mode</label>
+  <div class="radio-group">
+    <label><input type="radio" name="session_type" value="Online" required> Online</label>
+    <label><input type="radio" name="session_type" value="Offline"> Offline</label>
+  </div>
+
+  <input type="text" name="name" placeholder="Full Name" required>
+  <input type="email" name="email" placeholder="Email ID" required>
+  <input type="tel" name="phone" pattern="[0-9]{10}" placeholder="Enter 10-digit number" required>
+  
+  <select name="grade" required>
+    <option value="">--Select--</option>
+    <option value="Class 4-6">Class 4-6</option>
+    <option value="Class 7-8">Class 7-8</option>
+    <option value="Class 9-10">Class 9-10</option>
+    <option value="Class 11-12">Class 11-12</option>
+  </select>
+
+  <input type="date" name="date" required>
+  <button type="submit">Book Free Session</button>
+</form>
+
+<script>
+document.getElementById("contact-form").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const formData = {
+    session_type: this.session_type.value,
+    name: this.name.value,
+    email: this.email.value,
+    phone: this.phone.value,
+    grade: this.grade.value,
+    date: this.date.value
+  };
+
+  fetch("https://script.google.com/macros/s/AKfycbzWYFCjfEsGQYbyzhZkfv7NyG83w3u4t-FQKp6PXuog4Czk2MtxPxSgD5ZlQ0eN4YlYlA/exec", {
+    method: "POST",
+    body: JSON.stringify(formData)
+  })
+  .then(res => res.text())
+  .then(data => {
+    alert("Form submitted successfully!");
+    this.reset();
+  })
+  .catch(err => {
+    alert("Error submitting form: " + err);
+  });
+});
+</script>
+    </div>
+  </div>
+</section>
+
+  <!-- Courses Section -->
+  <section id="courses" class="courses" style="margin-top:3%;margin-left:10%;">
+    <h1>Comprehensive learning programs</h1>  
+      <h1>& classes for all students</h1>
+
+      <h2>Become lifelong learners with India's best teachers,</h2>
+        <h2>engaging video lessons and personalised learning journeys,</h2>
+        <img src="bcb12253-06c8-4a74-b029-bf2dadf3d268_1731x505.jpg" style="width:80%;">
+        <img src="Untitled.png"style="width:78%">
+
+        
+
+  <h1 style="margin-left:30%;">Get the BYJU'S advantage</h1>
+<div class="theam">
+  <div class="row2">
+    <div class="column2">
+      <span class="num">1</span>
+      <img src="concept-clarity.png" alt="Concept Clarity">
+      <h2>Conceptual clarity<br>through visualisation</h2>
+    </div>
+    <div class="column2">
+      <span class="num">2</span>
+      <img src="personalised-learning.png" alt="Personalised Learning">
+      <h2>Personalised learning<br>programs</h2>
+    </div>
+    <div class="column2">
+      <span class="num">3</span>
+      <img src="unmatched-attention.png" alt="Unmatched Attention">
+      <h2>Unmatched individual<br>attention</h2>
+    </div>
+  </div>
+</div>
+
+  <h1 style="margin-left:30%;">Our students and parents love us</h1>
+<div class="row3">
+  <div class="column3">
+    <h1>150+ Million</h1>
+    <h3>downloads</h3>
+  </div>
+  <div class="column3">
+    <h1>4.7+ Star</h1>
+    <h3>app rating</h3>
+  </div>
+  <div class="column3">
+    <h1>1701+ Cities</h1>
+    <h3>worldwide</h3>
+  </div>
+  <div class="column3">
+    <h1>71 mins avg.</h1>
+    <h3>time spent daily</h3>
+  </div>
+</div>
+<br>
+  </section>
+
+  <!-- ----------------------------------------------------About Section ------------------------------------------->
+  
+  <section id="about" class="about">
+    <div class="content-wrapper">
+      <div class="text-content">
+        <hr noshade >
+        <br>
+        <h2>About BYJU'S</h2>
+        <h4>BYJU’S is India’s largest ed-tech company and the creator of India’s most loved school learning app.</h4>
+
+        <p>
+          Launched in 2015, BYJU'S offers highly personalised and effective learning programs for classes 1 - 12 (K-12), and aspirants of competitive exams like JEE, IAS etc. With 50 million registered students and 3.5 million paid subscriptions, BYJU'S has become one of the most preferred education platforms across the globe.
+        </p>
+
+        <h3>What Makes Us Different?</h3>
+        <h4>Personalised Learning</h4>
+        <p>
+          Our niche is creating personalised learning experiences for every type of learner. The BYJU'S way of learning provides students a platform where they can learn, engage and be excited about charting their own path. The app brings together top teachers, technology, and content to create a world-class learning experience.
+        </p>
+
+        <h3>Why Choose Us?</h3>
+        <p>
+          Learning is pivotal for academic and life success. The Digital Age is shaping how students learn and what they become. At BYJU’S, we help students embrace this change by being their constant learning partner. We tailor learning journeys to each student, enabling them to become active, lifelong learners.
+        </p>
+
+        <h3>Our Three Pillars</h3>
+        <h4>Personalised Learning Journeys</h4>
+        <p>
+          Personalised Learning is at the core of our programs. Using knowledge graphs, we adapt and create learning paths for students. With over 1 lakh concepts, interactive videos, quizzes, and flashcards, we keep students engaged. Learning profiles help identify strengths and weaknesses to ensure steady progress.
+        </p>
+
+        <h3>Payment</h3>
+        <p>
+          BYJU'S offers multiple payment methods. Our payment gateways use secure encryption to keep your transaction details safe. You can pay using Internet Banking, Wallets, or QR Codes.
+        </p>
+      </div>
+      <br>
+      <hr noshade>
+     
+    </div>
+  </section>
+  
+
+  <!------------------------------------------- Footer--------------------------------------------------------------------- -->
+  <footer>
+    <p>&copy; 2025 BYJU'S Clone. All rights reserved.</p>
+    <p>@ziyakhan</p>
+
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
